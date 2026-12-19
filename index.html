@@ -170,6 +170,8 @@ body {
 .lang-toggle { position:fixed; top:14px; right:14px; z-index:50; display:flex; background:rgba(11,4,7,0.65); border:1px solid var(--border); border-radius:20px; padding:3px; backdrop-filter:blur(10px); }
 .lang-toggle button { font-family:'Nunito',sans-serif; font-size:12px; font-weight:800; letter-spacing:1px; color:var(--sub); background:transparent; border:none; padding:6px 12px; border-radius:16px; cursor:pointer; transition:all 0.2s; }
 .lang-toggle button.active { background:linear-gradient(135deg, var(--rose), var(--wine-deep)); color:#fff; }
+html[lang="en"] .amt-es { display:none; }
+html[lang="es"] .amt-en { display:none; }
 </style>
 </head>
 <body>
@@ -219,10 +221,14 @@ body {
     <div class="donation-box">
       <p data-i18n="donation">Si disfrutas mi contenido y quieres apoyarme, cualquier donación me ayuda muchísimo. ¡Gracias! 🖤🍷</p>
       <div class="donation-amounts">
-        <a href="https://paypal.me/lizgarza96/20MXN" target="_blank" rel="noopener" class="amount-btn">$20 MXN</a>
-        <a href="https://paypal.me/lizgarza96/50MXN" target="_blank" rel="noopener" class="amount-btn">$50 MXN</a>
-        <a href="https://paypal.me/lizgarza96/100MXN" target="_blank" rel="noopener" class="amount-btn">$100 MXN</a>
-        <a href="https://paypal.me/lizgarza96/200MXN" target="_blank" rel="noopener" class="amount-btn">$200 MXN</a>
+        <a href="https://paypal.me/lizgarza96/20MXN" target="_blank" rel="noopener" class="amount-btn amt-es">$20 MXN</a>
+        <a href="https://paypal.me/lizgarza96/50MXN" target="_blank" rel="noopener" class="amount-btn amt-es">$50 MXN</a>
+        <a href="https://paypal.me/lizgarza96/100MXN" target="_blank" rel="noopener" class="amount-btn amt-es">$100 MXN</a>
+        <a href="https://paypal.me/lizgarza96/200MXN" target="_blank" rel="noopener" class="amount-btn amt-es">$200 MXN</a>
+        <a href="https://paypal.me/lizgarza96/5USD" target="_blank" rel="noopener" class="amount-btn amt-en">$5 USD</a>
+        <a href="https://paypal.me/lizgarza96/10USD" target="_blank" rel="noopener" class="amount-btn amt-en">$10 USD</a>
+        <a href="https://paypal.me/lizgarza96/20USD" target="_blank" rel="noopener" class="amount-btn amt-en">$20 USD</a>
+        <a href="https://paypal.me/lizgarza96/50USD" target="_blank" rel="noopener" class="amount-btn amt-en">$50 USD</a>
       </div>
       <a href="https://paypal.me/lizgarza96" target="_blank" rel="noopener" class="donate-main"><i class="fa-brands fa-paypal"></i> <span data-i18n="paypal">Donar con PayPal</span></a>
     </div>
